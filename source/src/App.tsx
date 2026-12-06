@@ -79,8 +79,8 @@ export function App() {
             </div>
           </div>
           <ul className="also">
-            <li>عيادة فيزيتا، مركز طبي <span className="lat nowrap">1</span>، مدينتي، بحجز مسبق.</li>
-            <li>عيادة الصفوة، مركز طبي <span className="lat nowrap">1</span>، بحجز مسبق.</li>
+            <li>عيادة فيزيتا، مركز طبي <span className="lat nowrap">1</span>، مدينتي، يُحجز مسبقًا.</li>
+            <li>عيادة الصفوة، مركز طبي <span className="lat nowrap">1</span>، يُحجز مسبقًا.</li>
             <li>المستشفى البريطاني، الإيست هب.</li>
           </ul>
         </div>
